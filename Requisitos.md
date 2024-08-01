@@ -84,7 +84,8 @@ Como usuario con discapacidades, quiero que el sitio sea accesible utilizando te
 * Los elementos interactivos deben ser accesibles y tener descripciones adecuadas para los lectores de pantalla.
 
 HU010. Experiencia de Usuario
-### Descripción: Como usuario, quiero que la experiencia de navegación sea consistente en todas las páginas del sitio para evitar confusiones y mejorar la usabilidad.
+### Descripción: 
+Como usuario, quiero que la experiencia de navegación sea consistente en todas las páginas del sitio para evitar confusiones y mejorar la usabilidad.
 
 ### Criterios de Aceptación:
 * La interfaz de usuario debe tener un diseño consistente en todas las páginas (colores, fuentes, estilos de botones).
