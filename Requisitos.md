@@ -1,5 +1,7 @@
 # Requisitos funcionales (RF)
 
+## ÉPICA 1: GESTIÓN USUARIO
+
 ## HU001. Registrar Usuario
 ### Descripción: 
 Como nuevo usuario, quiero poder registrarme en el sitio para crear una cuenta y acceder a funcionalidades personalizadas.
@@ -17,6 +19,8 @@ Como usuario registrado, quiero poder iniciar sesión en el sitio para acceder a
 * Al enviar el formulario, los datos deben ser validados en el frontend.
 * Si la validación es exitosa, el usuario debe ser redirigido a la página de perfil o inicio.
 * Si la validación falla, se debe mostrar un mensaje de error.
+
+## ÉPICA 2: CONTROL DE PRODUCTOS
 
 ## HU003. Visualizar Productos
 ### Descripción: 
@@ -42,6 +46,8 @@ Como usuario, quiero poder ver los detalles de un producto para obtener informac
 * Debe haber un botón para agregar el producto al carrito.
 * La página debe permitir seleccionar la talla y mostrar el precio actualizado según la selección.
 
+## ÉPICA 3: COMPRA DE PRODUCTOS
+
 ## HU006. Agregar al Carrito
 ### Descripción: 
 Como usuario, quiero poder agregar productos a mi carrito de compras para poder comprarlos en el futuro.
@@ -60,6 +66,7 @@ Como usuario, quiero poder ver los productos que he agregado a mi carrito para r
 
 # Requisitos no funcionales (RNF)
 
+## ÉPICA 4: ATRIBUTOS DE CALIDAD
 ## HU008. Responsividad en Móviles y Escritorios
 ### Descripción: 
 Como usuario, quiero que el sitio sea completamente funcional y visualmente atractivo en dispositivos móviles y de escritorio.
