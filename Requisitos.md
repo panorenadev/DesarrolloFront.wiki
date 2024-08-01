@@ -1,4 +1,4 @@
-# Requisitos funcionales 
+# Requisitos funcionales (RF)
 
 ## HU001. Registrar Usuario
 ### Descripción: 
@@ -53,7 +53,45 @@ Como usuario, quiero poder agregar productos a mi carrito de compras para poder 
 ## HU007. Ver Carrito de Compras
 ### Descripción: 
 Como usuario, quiero poder ver los productos que he agregado a mi carrito para revisar mi selección antes de pagar.
-###Criterios de Aceptación:
+### Criterios de Aceptación:
 * La página del carrito debe mostrar todos los productos agregados con imágenes, nombres, precios y cantidades.
 * Debe mostrarse el total de la compra.
 * Debe haber opciones para eliminar productos del carrito o modificar la cantidad.
+
+# Requisitos no funcionales (RNF)
+
+## HU008. Responsividad en Móviles y Escritorios
+### Descripción: 
+Como usuario, quiero que el sitio sea completamente funcional y visualmente atractivo en dispositivos móviles y de escritorio.
+### Criterios de Aceptación:
+*El diseño debe adaptarse automáticamente a diferentes tamaños de pantalla (móviles, tabletas, escritorios).
+*Los elementos de la interfaz deben ser fáciles de usar en pantallas táctiles y con ratón.
+*El contenido debe ser legible y accesible sin necesidad de hacer zoom.
+
+## HU009. Accesibilidad para Usuarios con Discapacidades
+### Descripción: 
+Como usuario con discapacidades, quiero que el sitio sea accesible utilizando tecnologías de asistencia como lectores de pantalla y navegación por teclado.
+### Criterios de Aceptación:
+* El sitio debe cumplir con las pautas de accesibilidad WCAG 2.1 (por ejemplo, contraste de color, texto alternativo para imágenes).
+* Los formularios deben ser navegables con el teclado y las etiquetas deben estar claramente asociadas con los campos de entrada.
+* Los elementos interactivos deben ser accesibles y tener descripciones adecuadas para los lectores de pantalla.
+
+HU010. Experiencia de Usuario
+### Descripción: Como usuario, quiero que la experiencia de navegación sea consistente en todas las páginas del sitio para evitar confusiones y mejorar la usabilidad.
+
+### Criterios de Aceptación:
+* La interfaz de usuario debe tener un diseño consistente en todas las páginas (colores, fuentes, estilos de botones).
+* Los elementos interactivos deben tener comportamientos y respuestas consistentes.
+* Debe haber una navegación intuitiva y clara entre las páginas.
+
+## HU010. Diseño Web Sostenible
+
+### Descripción: 
+Como usuario de la tienda en línea, quiero que el sitio web esté diseñado de manera sostenible, para reducir el impacto ambiental del uso del sitio y mejorar la eficiencia energética, lo que contribuirá a una experiencia de compra responsable y consciente.
+
+### Criterios de Aceptación:
+* Optimización de Imágenes: Todas las imágenes del sitio están optimizadas para reducir el tamaño de archivo sin sacrificar la calidad visual, lo que disminuye el consumo de ancho de banda.
+* Cargar Bajo Demanda: El sitio utiliza técnicas de carga bajo demanda para cargar solo los recursos necesarios en cada momento, reduciendo el uso innecesario de datos.
+* Diseño Eficiente: El sitio está diseñado con un enfoque en la eficiencia energética, utilizando prácticas como el uso eficiente de CSS y JavaScript
+
+
